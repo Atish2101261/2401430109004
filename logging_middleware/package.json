@@ -1,0 +1,12 @@
+{
+  "name": "logging-middleware",
+  "version": "1.0.0",
+  "description": "Express HTTP request/response logging middleware",
+  "main": "index.js",
+  "scripts": {
+    "test": "node test.js"
+  },
+  "keywords": ["express", "middleware", "logging", "http"],
+  "author": "Developer",
+  "license": "MIT"
+}
